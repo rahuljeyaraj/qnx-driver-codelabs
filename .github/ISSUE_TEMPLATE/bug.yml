@@ -1,0 +1,67 @@
+# SPDX-FileCopyrightText: 2026 Rahul Jeyaraj
+# SPDX-License-Identifier: Apache-2.0
+
+name: Bug report
+description: The code, a check script or a codelab step does not work as the codelab says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Security problems go through private
+        reporting instead; see SECURITY.md.
+  - type: input
+    id: codelab
+    attributes:
+      label: Codelab and step
+      description: The codelab's number or title, and the step's title.
+      placeholder: Codelab 1, Check your resource manager
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tag or commit
+      description: The tag the codelab links to, or a commit SHA.
+      placeholder: part-1 or 1a2b3c4d5e6f
+    validations:
+      required: true
+  - type: input
+    id: sdp-version
+    attributes:
+      label: QNX SDP version and image
+      placeholder: "8.0, Quick Start Target Image for the Raspberry Pi 4"
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board
+      placeholder: Raspberry Pi 4 Model B, 4 GB
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The commands you ran, in order.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual output
+      description: What the codelab says you should see, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Check script output
+      description: What the folder's check script printed, if you ran it.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
