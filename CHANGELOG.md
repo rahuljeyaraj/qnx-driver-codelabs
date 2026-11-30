@@ -13,4 +13,10 @@ with a tag instead, such as `part-1`.
 
 ## [Unreleased]
 
+### Added
+
+- `part1/`, the code for Codelab 1: the step files `hello-c1-5.c` to
+  `hello-c1-17.c`, the check script `check-part1.sh` and a Makefile that
+  builds `hello` from the last step file.
+
 [unreleased]: https://github.com/rahuljeyaraj/qnx-driver-codelabs/commits/main
