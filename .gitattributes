@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 Rahul Jeyaraj
+# SPDX-License-Identifier: Apache-2.0
+
+# Store and check out text files with LF on every platform, Windows
+# included. The check scripts run on the Pi, where a CR at the end of a
+# line breaks them.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary

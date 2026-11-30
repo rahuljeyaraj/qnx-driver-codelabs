@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Rahul Jeyaraj
+# SPDX-License-Identifier: Apache-2.0
+#
+# Files clang-format leaves alone (read by clang-format 18 and later).
+# The step files are byte for byte the code that the codelabs show, laid
+# out for a reader of the codelab.
+part*/steps/**
