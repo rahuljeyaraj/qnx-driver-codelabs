@@ -2,19 +2,19 @@
 # SPDX-FileCopyrightText: 2026 Rahul Jeyaraj
 # SPDX-License-Identifier: Apache-2.0
 #
-# check-part1.sh: checks your /dev/hello resource manager from the first
+# check-codelab-1.sh: checks your /dev/hello resource manager from the first
 # codelab, on the Pi.
 # It prints PASS or FAIL for each check and leaves nothing running.
 #
 # Usage, as qnxuser, in the folder with your resource manager:
-#     sh check-part1.sh            (checks ./hello)
-#     sh check-part1.sh ./hello2   (checks another file)
+#     sh check-codelab-1.sh            (checks ./hello)
+#     sh check-codelab-1.sh ./hello2   (checks another file)
 # It uses sudo to start and stop the resource manager as root.
 
 PROG=${1:-./hello}
 DEV=/dev/hello
 SUDO=${SUDO:-sudo}
-TMP=/tmp/check-part1.$$
+TMP=/tmp/check-codelab-1.$$
 pass=0
 fail=0
 pid=
@@ -98,9 +98,9 @@ else
 fi
 
 # 5. Writing changes what reading returns.
-echo "check-part1" >"$DEV" 2>/dev/null
+echo "check-codelab-1" >"$DEV" 2>/dev/null
 out=$(cat "$DEV" 2>/dev/null)
-if [ "$out" = "check-part1" ]; then
+if [ "$out" = "check-codelab-1" ]; then
 	ok "echo to $DEV changes what cat prints"
 else
 	bad "echo to $DEV changes what cat prints" \

@@ -21,9 +21,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: Tag or commit
-      description: The tag the codelab links to, or a commit SHA.
-      placeholder: part-1 or 1a2b3c4d5e6f
+      label: Commit
+      description: main, or the commit SHA from the file's history on GitHub.
+      placeholder: main or 1a2b3c4d5e6f
     validations:
       required: true
   - type: input

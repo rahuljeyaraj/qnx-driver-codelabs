@@ -12,7 +12,7 @@ pathname `/dev/hello`. `cat /dev/hello` reads a greeting from it, and
 | File | What it is |
 |---|---|
 | `steps/hello-c1-5.c` to `steps/hello-c1-17.c` | `hello.c` as it is at the end of each step that changes it. The number is the step's number in the codelab. |
-| `check-part1.sh` | A script that checks six things your resource manager should do, and prints PASS or FAIL for each |
+| `check-codelab-1.sh` | A script that checks six things your resource manager should do, and prints PASS or FAIL for each |
 | `Makefile` | Builds `hello` from `steps/hello-c1-17.c`, the code the codelab ends with |
 
 ## Starting here?
@@ -23,7 +23,7 @@ image has `cc` and `make`.
 
 ```sh
 make
-sh check-part1.sh
+sh check-codelab-1.sh
 ```
 
 The script starts and stops `hello` itself, with `sudo`. It stops at

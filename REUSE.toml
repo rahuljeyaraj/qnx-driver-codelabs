@@ -15,7 +15,7 @@ SPDX-License-Identifier = "Apache-2.0"
 # The step files are byte for byte the code that the codelabs show. Their
 # header has the licence line only, so the copyright is recorded here.
 [[annotations]]
-path = "part*/steps/**"
+path = "codelab-*/steps/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Rahul Jeyaraj"
 SPDX-License-Identifier = "Apache-2.0"
