@@ -31,8 +31,9 @@ Please include:
 
 ## Supported versions
 
-Fixes go into `main`. A tag such as `part-1` never moves, so the
-codelab that links to it is updated to point at a new tag.
+Fixes go into `main`, in the folder of the codelab they belong to. If
+a fix changes a file that a codelab shows, the codelab text is updated
+with it.
 
 ## Out of scope
 

@@ -50,9 +50,9 @@ jobs:
               git diff --quiet "$BASE" HEAD -- .clang-format \
                   .clang-format-ignore \
                   .github/requirements-clang-format.txt; then
-            files=$(git diff --name-only --diff-filter=ACMR "$BASE" HEAD -- '*.c' '*.h' ':!part*/steps/')
+            files=$(git diff --name-only --diff-filter=ACMR "$BASE" HEAD -- '*.c' '*.h' ':!codelab-*/steps/')
           else
-            files=$(git ls-files -- '*.c' '*.h' ':!part*/steps/')
+            files=$(git ls-files -- '*.c' '*.h' ':!codelab-*/steps/')
           fi
           if [ -z "$files" ]; then
             echo "No C files to check."
@@ -85,7 +85,7 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           # Areas and rules: CONTRIBUTING.md, section "Commits".
-          areas='part1|steps|check|build|docs|ci|tools'
+          areas='codelab-1|steps|check|build|docs|ci|tools'
           if [ -n "$BASE" ] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
             commits=$(git rev-list --no-merges "$BASE..$HEAD_SHA")
           else

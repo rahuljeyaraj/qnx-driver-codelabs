@@ -104,14 +104,14 @@ builds it with cc, and the reader has no Makefile in their folder.
 Give the cc command from the codelab instead.
 
 Tested on Raspberry Pi 4B, SDP 8.0 Quick Start image: removed hello and
-ran check-part1.sh; it printed the new hint.
+ran check-codelab-1.sh; it printed the new hint.
 
 Assisted-by: Claude:claude-opus-5-5
 Signed-off-by: Your Name <you@example.com>
 ```
 
-- **Areas:** `part1` (a codelab's folder; later codelabs add `part2`
-  and so on), `steps` (step files), `check` (check scripts), `build`,
+- **Areas:** `codelab-1` (a codelab's folder; later codelabs add
+  `codelab-2` and so on), `steps` (step files), `check` (check scripts), `build`,
   `docs`, `ci`, `tools`.
 - **Subject:** imperative mood, 72 characters or fewer, no full stop.
 - **Body:** wrapped at 72 columns. It says what was wrong, why this is

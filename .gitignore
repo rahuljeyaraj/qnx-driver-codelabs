@@ -5,4 +5,4 @@
 *.code-workspace
 
 # Programs built by make in each folder
-/part*/hello
+/codelab-*/hello

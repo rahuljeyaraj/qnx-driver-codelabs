@@ -22,13 +22,14 @@ with it.
 
 | Folder | Codelab | What it holds |
 |---|---|---|
-| [part1/](part1/) | Codelab 1, Write a QNX Resource Manager That Handles Read and Write | The resource manager `hello`, which registers `/dev/hello`, the step files, a check script and a Makefile |
+| [codelab-1/](codelab-1/) | Codelab 1, Write a QNX Resource Manager That Handles Read and Write | The resource manager `hello`, which registers `/dev/hello`, the step files, a check script and a Makefile |
 
-## Tags
+## Links
 
-The codelab for a folder links to its files at a tag, such as `part-1`
-for `part1/`. So the files a reader opens always match the codelab
-text, even when `main` has moved on. A tag never moves.
+Each codelab links to its folder on `main`, such as `codelab-1/` for
+Codelab 1. A folder stays the same once its codelab is published, so
+the files a reader opens always match the codelab text. A later codelab
+adds its own folder.
 
 ## How the code was tested
 
