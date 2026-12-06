@@ -9,10 +9,10 @@
 
 /* Headers */
 #include <stdio.h>
-#include <errno.h>
-#include <string.h>
 #include <sys/iofunc.h>		/* must come before sys/dispatch.h */
 #include <sys/dispatch.h>
+#include <errno.h>
+#include <string.h>
 
 /* The pathname our resource manager will register. */
 #define HELLO_PATH	"/dev/hello"
