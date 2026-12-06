@@ -25,6 +25,7 @@ main(void)
 		perror("dispatch_create");
 		return (1);
 	}
+	fprintf(stderr, "hello: channel created\n");
 
 	/* TODO 2: Fill the tables. */
 

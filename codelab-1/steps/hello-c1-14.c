@@ -96,6 +96,7 @@ main(void)
 		perror("dispatch_create");
 		return (1);
 	}
+	fprintf(stderr, "hello: channel created\n");
 
 	/*
 	 * 2. Fill both tables with QNX's POSIX-layer default functions. They
@@ -106,6 +107,7 @@ main(void)
 	iofunc_func_init(_RESMGR_CONNECT_NFUNCS, &connect_funcs,
 	    _RESMGR_IO_NFUNCS, &io_funcs);
 	io_funcs.write = hello_write;
+	fprintf(stderr, "hello: tables filled\n");
 
 	/*
 	 * 3. Set the I/O attribute structure. /dev/hello is a character
@@ -114,6 +116,7 @@ main(void)
 	 *    to use.
 	 */
 	iofunc_attr_init(&attr, S_IFCHR | 0666, NULL, NULL);
+	fprintf(stderr, "hello: attributes set\n");
 
 	/*
 	 * 4. Register the pathname /dev/hello. If that fails, say why and
@@ -127,7 +130,7 @@ main(void)
 			fprintf(stderr, "hello: start it as root: sudo ./hello\n");
 		return (1);
 	}
-	fprintf(stderr, "hello: %s is ready\n", HELLO_PATH);
+	fprintf(stderr, "hello: %s registered\n", HELLO_PATH);
 
 	/*
 	 * 5. Wait for a message, handle it, and wait again, for ever.
@@ -137,6 +140,7 @@ main(void)
 		perror("dispatch_context_alloc");
 		return (1);
 	}
+	fprintf(stderr, "hello: waiting for messages\n");
 	for (;;) {
 		if (dispatch_block(ctp) == NULL) {
 			perror("dispatch_block");
