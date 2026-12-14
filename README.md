@@ -10,15 +10,17 @@ teaches one thing about **resource managers**, the processes in user
 space that do the job a device driver does on Linux. The reader builds
 and runs everything on a Raspberry Pi.
 
-This repository holds the code that the codelabs link to. The codelab
-text is published separately.
+The codelabs are for QNX's
+[codelabs repository](https://github.com/qnx/codelabs). Codelab 1 is
+offered there in [pull request 133](https://github.com/qnx/codelabs/pull/133),
+with its text and the files it links to. This repository holds copies
+of those files.
 
 ## Folders
 
 Each codelab has its own folder. For each step that changes the code,
-`steps/` holds the whole file as it is at the end of that step. The
-codelab links to these files, so a reader can compare their own file
-with it.
+`steps/` holds the whole file as it is at the end of that step, so a
+reader can compare their own file with it.
 
 | Folder | Codelab | What it holds |
 |---|---|---|
@@ -26,10 +28,11 @@ with it.
 
 ## Links
 
-Each codelab links to its folder on `main`, such as `codelab-1/` for
-Codelab 1. A folder stays the same once its codelab is published, so
-the files a reader opens always match the codelab text. A later codelab
-adds its own folder.
+Codelab 1 links to the files in QNX's repository, not to the copies
+here. Those links work once the pull request is merged. Until then, use
+the files in `codelab-1/`, which are the same. A change to a file here
+must also be made in QNX's repository. A later codelab adds its own
+folder.
 
 ## How the code was tested
 
